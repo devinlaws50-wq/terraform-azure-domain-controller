@@ -1,4 +1,5 @@
 # Week 10 – Azure Active Directory Domain Controller (Terraform)
+[![Terraform Validate](https://github.com/devinlaws50-wq/terraform-azure-domain-controller/actions/workflows/terraform-validate.yml/badge.svg)](https://github.com/devinlaws50-wq/terraform-azure-domain-controller/actions/workflows/terraform-validate.yml)
 
 ![Terraform](https://img.shields.io/badge/IaC-Terraform-7B42F6?logo=terraform&logoColor=white)
 ![Azure](https://img.shields.io/badge/Cloud-Microsoft%20Azure-0078D4?logo=microsoftazure&logoColor=white)
